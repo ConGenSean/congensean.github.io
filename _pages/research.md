@@ -118,16 +118,14 @@ Research opportunities depend on project availability, supervision arrangements,
 
 ## Research regions
 
-Explore approximate geographic regions associated with my research. These markers do not identify exact field sampling locations.
+#Explore approximate geographic regions associated with my research. These markers do not identify exact field sampling locations.
 
-{% include research-map.html %}
+#{% include research-map.html %}
 
 ## Species I study
 
 {% include species-cards.html %}
 
 ## Recent publications and research attention
-
-The following entries can be updated automatically from OpenAlex once my author identifier is configured. Altmetric badges display attention where available; a missing badge does not imply no research impact.
 
 {% include publications-widget.html %}
