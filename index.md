@@ -14,33 +14,33 @@ header:
 excerpt: "Understanding biodiversity. Informing conservation. Sharing science."
 ---
 
-# Hi, I'm Sean Buckley
+#Hi, I'm Sean Buckley
 
 I'm Dr Sean Buckley, a lecturer and researcher at Edith Cowan University in Western Australia. My work draws on conservation genetics, evolutionary biology and ecology to understand how biodiversity arises, persists and responds to environmental change.
 
 I'm particularly interested in the evolutionary history of Australian wildlife and how populations respond to contemporary pressures, including urbanisation, habitat modification and climate change. I also enjoy sharing science through teaching, storytelling, outreach and photography.
 
-## Explore my work
+##Explore my work
 
-### Research
+###Research
 
 I use genetics, genomics and ecological approaches to investigate biodiversity and inform conservation decisions.
 
 [Explore my research](/research/){: .btn .btn--primary }
 
-### Science communication
+###Science communication
 
 I write and speak about evolution, ecology and conservation, with an emphasis on accessible, engaging stories about science.
 
 [Explore science communication](/communication/){: .btn .btn--primary }
 
-### Wildlife photography
+###Wildlife photography
 
 A selection of my photographs of wildlife, taken during fieldwork, travel and time spent exploring nature.
 
 [View photography](/photography/){: .btn .btn--primary }
 
-## Featured work
+##Featured work
 
 <!-- Replace these examples with current projects, events and images. -->
 
