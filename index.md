@@ -25,8 +25,7 @@ As a science communicator, I’m also passionate about making science accessible
 
 I'm also a proud member of the Queers in STEM network and an advocate for LGBTQIA+ visibility and inclusion in research, with a strong interest in creating supportive, equitable science.
 
-<div class="feature-section">
-
+<div class="feature-section research-section">
   <div class="feature-text">
     <h2>Research</h2>
 
@@ -43,17 +42,14 @@ I'm also a proud member of the Queers in STEM network and an advocate for LGBTQI
       Explore my research
     </a>
   </div>
-
   <div class="feature-image">
     <img
       src="/assets/images/research-feature.jpg"
       alt="Conservation genetics research">
   </div>
-
 </div>
 
-<div class="feature-section reverse">
-
+<div class="feature-section communication-section reverse">
   <div class="feature-text">
     <h2>Science Communication</h2>
 
@@ -71,17 +67,14 @@ I'm also a proud member of the Queers in STEM network and an advocate for LGBTQI
       Explore science communication
     </a>
   </div>
-
   <div class="feature-image">
     <img
       src="/assets/images/communication-feature.jpg"
       alt="Science communication and outreach">
   </div>
-
 </div>
 
-<div class="feature-section">
-
+<div class="feature-section photography-section">
   <div class="feature-text">
     <h2>Wildlife Photography</h2>
 
@@ -98,13 +91,11 @@ I'm also a proud member of the Queers in STEM network and an advocate for LGBTQI
       View photography
     </a>
   </div>
-
   <div class="feature-image">
     <img
       src="/assets/images/photography-feature.JPG"
       alt="Australian wildlife photography">
   </div>
-
 </div>
 
 ## Featured work
