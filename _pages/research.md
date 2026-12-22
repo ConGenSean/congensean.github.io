@@ -1,13 +1,13 @@
 ---
 title: "Research"
-permalink: /research/
 layout: single
+permalink: /research/
+classes:
+  - research-page
 author_profile: true
 toc: true
 toc_label: "On this page"
 toc_sticky: true
-classes:
-  - research-page
 ---
 
 # Understanding biodiversity in a changing world
