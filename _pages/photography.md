@@ -1,10 +1,13 @@
 ---
 title: "Wildlife Photography"
-permalink: /photography/
 layout: single
-author_profile: true
+permalink: /photography/
 classes:
   - photography-page
+author_profile: true
+toc: true
+toc_label: "On this page"
+toc_sticky: true
 ---
 
 # Biodiversity through the lens
