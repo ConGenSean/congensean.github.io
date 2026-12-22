@@ -1,13 +1,13 @@
 ---
 title: "Science Communication"
-permalink: /communication/
 layout: single
+permalink: /communication/
+classes:
+  - communication-page
 author_profile: true
 toc: true
 toc_label: "On this page"
 toc_sticky: true
-classes:
-  - communication-page
 ---
 
 # Making science accessible
