@@ -88,11 +88,10 @@ I'm also a proud member of the Queers in STEM network and an advocate for LGBTQI
     <h3>Wildlife Photography</h3>
 
     <p>
-      One of my main hobbies is wildlife
+      One of my main hobbies is (amateur) wildlife
       photography, both as a way of interacting
-      with and documenting biodiversity and as
-      an (amateur) art form during fieldwork, 
-      travel and time spent exploring nature.
+      with and documenting biodiversity during
+      fieldwork, travel and general nature exploration.
       Many of these can be found on my iNaturalist
       account as well.
     </p>
