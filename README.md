@@ -2,23 +2,6 @@
 
 This is a **content and widget overlay** for a Minimal Mistakes Jekyll site, not a complete standalone theme installation. Copy the folders into a working Minimal Mistakes starter repository. Configure `_config.yml` to include `_pages` (see below) and build/deploy with GitHub Pages.
 
-## Jekyll configuration
-
-Add or merge these settings into your existing `_config.yml`:
-
-```yaml
-include: ["_pages"]
-# Optional; leave unset until configured:
-# formspree_id: your_form_id
-# goatcounter_code: your_site_name
-```
-
-For GoatCounter, add this to `_includes/head/custom.html` or the appropriate theme head/footer custom include (create the folder/file if needed):
-
-```liquid
-{% include analytics-extra.html %}
-```
-
 ## Setup checklist
 
 1. Replace professional email and profile link placeholders in `_pages/contact.md`.
