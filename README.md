@@ -4,8 +4,6 @@ This is a **content and widget overlay** for a Minimal Mistakes Jekyll site, not
 
 ## Setup checklist
 
-1. Replace professional email and profile link placeholders in `_pages/contact.md`.
-2. Add your own homepage hero image at `assets/images/home-hero.jpg`, or remove `overlay_image` from the home front matter.
 3. Add photographs under `assets/images/photography/` and edit `_data/photos.json` (sample record below). Images are **not included**.
 4. Verify/edit `_data/research_locations.json`: regional coordinates are illustrative, **not exact sampling sites**.
 5. Replace sample publication data with verified citations. To enable automated updates, set GitHub repository **Actions variable** `OPENALEX_AUTHOR_ID` to your verified OpenAlex author ID (e.g. `A1234567890`). Run the workflow manually once; it subsequently runs weekly. This overwrites `_data/publications.json` with OpenAlex metadata. Review author disambiguation and metadata before relying on it.
