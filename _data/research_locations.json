@@ -1,23 +1,128 @@
 [
   {
-    "name": "Perth urban gradient",
+    "name": "Perth metropolitan region",
     "lat": -31.95,
     "lon": 115.86,
-    "description": "Urban landscape genomics and adaptation in Australian skinks. Approximate regional marker.",
-    "link": "/research/"
+    "description": "Urban landscape genomics and genomic vulnerability in southwestern Australian wildlife; regional reference point.",
+    "link": "https://doi.org/10.1111/mec.70568",
+    "region": "Western Australia",
+    "precision": "regional"
   },
   {
-    "name": "Southwestern Australia",
-    "lat": -33.5,
-    "lon": 116.1,
-    "description": "Evolutionary history and biogeography of freshwater biodiversity. Approximate regional marker.",
-    "link": "/research/"
+    "name": "Swan Coastal Plain",
+    "lat": -32.2,
+    "lon": 115.82,
+    "description": "Northern-range western ringtail possum populations and genomic vulnerability; representative regional location.",
+    "link": "https://doi.org/10.1111/mec.70568",
+    "region": "Western Australia",
+    "precision": "regional"
   },
   {
-    "name": "Bendigo region, Victoria",
+    "name": "Busselton–Geographe region",
+    "lat": -33.65,
+    "lon": 115.35,
+    "description": "Southwest coastal part of the western ringtail possum range; representative location, not a verified sample site.",
+    "link": "https://doi.org/10.1111/mec.70568",
+    "region": "Western Australia",
+    "precision": "range representative"
+  },
+  {
+    "name": "Manjimup region",
+    "lat": -34.24,
+    "lon": 116.15,
+    "description": "Southwestern forest region associated with threatened marsupial conservation and climate vulnerability; not an exact study site.",
+    "link": "https://doi.org/10.1111/mec.70568",
+    "region": "Western Australia",
+    "precision": "range representative"
+  },
+  {
+    "name": "Pemberton region",
+    "lat": -34.44,
+    "lon": 116.03,
+    "description": "Southwestern forest biodiversity and western ringtail possum range; representative point.",
+    "link": "https://doi.org/10.1111/mec.70568",
+    "region": "Western Australia",
+    "precision": "range representative"
+  },
+  {
+    "name": "Margaret River region",
+    "lat": -33.95,
+    "lon": 115.08,
+    "description": "Southwestern biodiversity hotspot, relevant to pygmy perch biogeography; representative regional marker.",
+    "link": "https://doi.org/10.1038/s41437-024-00700-6",
+    "region": "Western Australia",
+    "precision": "regional"
+  },
+  {
+    "name": "Denmark region",
+    "lat": -34.96,
+    "lon": 117.35,
+    "description": "South-coast freshwater biodiversity and pygmy perch evolutionary history; representative regional marker.",
+    "link": "https://doi.org/10.1038/s41437-024-00700-6",
+    "region": "Western Australia",
+    "precision": "regional"
+  },
+  {
+    "name": "Albany region",
+    "lat": -35.02,
+    "lon": 117.88,
+    "description": "South-coast freshwater biodiversity and pygmy perch evolutionary history; representative regional marker.",
+    "link": "https://doi.org/10.1071/MF24257",
+    "region": "Western Australia",
+    "precision": "regional"
+  },
+  {
+    "name": "Bendigo",
     "lat": -36.76,
     "lon": 144.28,
-    "description": "Community-supported threatened freshwater fish restoration. Approximate regional marker.",
-    "link": "https://theg-cat.com/2024/01/12/reviving-rivers-a-community-led-tale-of-fish-conservation/"
+    "description": "Community-led captive breeding and reintroduction of southern pygmy perch in wetlands around Bendigo.",
+    "link": "https://doi.org/10.1111/csp2.13054",
+    "region": "Victoria",
+    "precision": "documented regional"
+  },
+  {
+    "name": "Strathfieldsaye / Cadella Way area",
+    "lat": -36.8,
+    "lon": 144.35,
+    "description": "Cadella Way wetland, publicly reported reintroduction area; approximate suburb-level marker.",
+    "link": "https://news.flinders.edu.au/blog/2024/02/13/native-fish-making-a-comeback/",
+    "region": "Victoria",
+    "precision": "documented regional"
+  },
+  {
+    "name": "Gunbower Forest region",
+    "lat": -35.8,
+    "lon": 144.3,
+    "description": "Regional restoration landscape associated with southern pygmy perch reintroductions; approximate regional marker.",
+    "link": "https://www.nativefish.asn.au/userfiles/files/SPP%20Media%20release.pdf",
+    "region": "Victoria",
+    "precision": "documented regional"
+  },
+  {
+    "name": "Southeastern Victoria",
+    "lat": -38.1,
+    "lon": 146.5,
+    "description": "Representative southeastern Australian region for southern and Yarra pygmy perch phylogeography; not an exact sampling site.",
+    "link": "https://doi.org/10.1186/s12862-022-01990-2",
+    "region": "Victoria",
+    "precision": "broad representative"
+  },
+  {
+    "name": "Lower Murray region",
+    "lat": -35.15,
+    "lon": 139.45,
+    "description": "Representative Murray–Darling / southeastern Australian context for southern pygmy perch biogeography; not an exact sampling site.",
+    "link": "https://doi.org/10.1111/mec.16082",
+    "region": "South Australia",
+    "precision": "broad representative"
+  },
+  {
+    "name": "Southeastern South Australia",
+    "lat": -37.45,
+    "lon": 140.85,
+    "description": "Representative southeastern Australian freshwater-fish biogeography; not an exact sampling site.",
+    "link": "https://doi.org/10.1098/rsos.172125",
+    "region": "South Australia",
+    "precision": "broad representative"
   }
 ]
