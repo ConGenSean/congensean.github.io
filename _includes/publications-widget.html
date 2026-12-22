@@ -1,0 +1,9 @@
+<div class="research-widget">
+{% assign pubs = site.data.publications | sort: 'year' | reverse %}
+{% for pub in pubs limit:8 %}
+<article class="pub-entry"><strong><a href="{{ pub.url }}">{{ pub.title }}</a></strong><br><small>{{ pub.journal }} · {{ pub.year }}</small>{% if pub.note %}<p>{{ pub.note }}</p>{% endif %}
+{% if pub.doi %}<div class="altmetric-embed" data-badge-type="donut" data-doi="{{ pub.doi }}" aria-label="Altmetric attention badge for this publication"></div>{% endif %}</article>
+{% endfor %}
+</div>
+<script src="https://embed.altmetric.com/assets/embed.js" async></script>
+<link rel="stylesheet" href="{{ '/assets/css/widgets.css' | relative_url }}">

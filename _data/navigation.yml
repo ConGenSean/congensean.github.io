@@ -1,9 +1,14 @@
 main:
-  - title: "Posts"
-    url: /posts/
-  - title: "Categories"
-    url: /categories/
-  - title: "Tags"
-    url: /tags/
-  - title: "About"
-    url: /about/
+  - title: "Home"
+    url: /
+  - title: "Research"
+    url: /research/
+  - title: "Communication"
+    url: /communication/
+  - title: "Photography"
+    url: /photography/
+  - title: "Blog ↗"
+    url: https://theg-cat.com/
+    target: _blank
+  - title: "Contact"
+    url: /contact/

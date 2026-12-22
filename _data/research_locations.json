@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Perth urban gradient",
+    "lat": -31.95,
+    "lon": 115.86,
+    "description": "Urban landscape genomics and adaptation in Australian skinks. Approximate regional marker.",
+    "link": "/research/"
+  },
+  {
+    "name": "Southwestern Australia",
+    "lat": -33.5,
+    "lon": 116.1,
+    "description": "Evolutionary history and biogeography of freshwater biodiversity. Approximate regional marker.",
+    "link": "/research/"
+  },
+  {
+    "name": "Bendigo region, Victoria",
+    "lat": -36.76,
+    "lon": 144.28,
+    "description": "Community-supported threatened freshwater fish restoration. Approximate regional marker.",
+    "link": "https://theg-cat.com/2024/01/12/reviving-rivers-a-community-led-tale-of-fish-conservation/"
+  }
+]

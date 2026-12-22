@@ -1,0 +1,8 @@
+<div id="wildlife-gallery" class="research-widget">
+ <div class="widget-controls"><label>Wildlife group <select id="photo-group"><option value="all">All groups</option></select></label><label>Location <select id="photo-location"><option value="all">All locations</option></select></label></div>
+ <div id="photo-grid" class="photo-grid" aria-live="polite"></div>
+ <dialog id="photo-dialog" aria-label="Wildlife photograph"><button type="button" id="photo-close">Close ×</button><figure><img id="photo-full" alt=""><figcaption id="photo-caption"></figcaption></figure><div class="widget-controls"><button type="button" id="photo-prev">Previous</button><button type="button" id="photo-next">Next</button></div></dialog>
+</div>
+<script type="application/json" id="photos-data">{{ site.data.photos | jsonify }}</script>
+<script src="{{ '/assets/js/photography.js' | relative_url }}" defer></script>
+<link rel="stylesheet" href="{{ '/assets/css/widgets.css' | relative_url }}">

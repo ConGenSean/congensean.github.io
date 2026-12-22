@@ -1,0 +1,2 @@
+<div class="species-grid">{% for species in site.data.species %}<article class="species-card"><h3><em>{{ species.name }}</em></h3><strong>{{ species.label }}</strong><p>{{ species.description }}</p><a href="{{ species.link }}">Explore related work →</a></article>{% endfor %}</div>
+<link rel="stylesheet" href="{{ '/assets/css/widgets.css' | relative_url }}">
