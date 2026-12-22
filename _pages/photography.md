@@ -3,6 +3,8 @@ title: "Wildlife Photography"
 permalink: /photography/
 layout: single
 author_profile: true
+classes:
+  - photography-page
 ---
 
 # Biodiversity through the lens
