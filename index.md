@@ -21,7 +21,7 @@ excerpt: "Understanding biodiversity. Informing conservation. Sharing science."
 
 I’m a conservation and ecological geneticist with a focus on understanding how evolutionary and genomic research can inform conservation management of biodiversity. My research spans population genetics, phylogeography, and adaptive genomics, with applications in conservation planning, conservation translocations (including genetic rescue), and threatened species recovery. I work across a range of Australian fauna - (currently) including freshwater fishes, marsupials, reptiles, and birds - using genomic tools to address real-world conservation challenges.
 
-As a science communicator, I’m also passionate about making science accessible, inclusive, and engaging. I regularly communicate science through outreach talks, media contributions, and my long-running blog [The G-CAT](https://theg-cat.com/), which explores conservation, ecology, evolution and genetics. I teach across a range of biological science undergraduate and postgraduate units, aiming to equip students with practical skills and critical thinking for real-world environmental applications. As the Edith Cowan University representative in the Pawsey Supercomputing Research Centre Champions Program, I'm also passionate about supporting research staff and students to use and engage with high-performance computing capabilities.
+As a science communicator, I’m also passionate about making science accessible, inclusive, and engaging. I regularly communicate science through outreach talks, media contributions, and my long-running blog [The G-CAT](https://theg-cat.com/), which explores conservation, ecology, evolution and genetics. I teach across a range of biological science undergraduate and postgraduate units, aiming to equip students with practical skills and critical thinking for real-world environmental applications. As the Edith Cowan University representative in the [Pawsey Supercomputing Research Centre Champions Program](https://pawsey.org.au/meet-the-pawsey-champions/), I'm also passionate about supporting research staff and students to use and engage with high-performance computing capabilities.
 
 I'm also a proud member of the Queers in STEM network and an advocate for LGBTQIA+ visibility and inclusion in research, with a strong interest in creating supportive, equitable science.
 
@@ -33,9 +33,12 @@ I'm also a proud member of the Queers in STEM network and an advocate for LGBTQI
     <h3>Research</h3>
 
     <p>
-      I use genetics, genomics and ecological approaches
+      I use genomic, environmental and ecological approaches
       to investigate biodiversity and inform conservation
-      decisions.
+      decisions. My primary research interests include
+      informing conservation translocations; delineating
+      cryptic species; and understanding capacity for 
+      threatened species to adapt to climate change.
     </p>
 
     <a href="/research/" class="btn btn--primary">
@@ -59,7 +62,11 @@ I'm also a proud member of the Queers in STEM network and an advocate for LGBTQI
     <p>
       I write and speak about evolution, ecology and
       conservation, with an emphasis on accessible,
-      engaging stories about science.
+      engaging stories about science. I also teach
+      across a range of broad and biological science
+      topics, for both undergraduate and postgraduate
+      units.
+      
     </p>
 
     <a href="/communication/" class="btn btn--primary">
@@ -81,9 +88,13 @@ I'm also a proud member of the Queers in STEM network and an advocate for LGBTQI
     <h3>Wildlife Photography</h3>
 
     <p>
-      A selection of my photographs of wildlife,
-      taken during fieldwork, travel and time
-      spent exploring nature.
+      One of my main hobbies is wildlife
+      photography, both as a way of interacting
+      with and documenting biodiversity and as
+      an (amateur) art form during fieldwork, 
+      travel and time spent exploring nature.
+      Many of these can be found on my iNaturalist
+      account as well.
     </p>
 
     <a href="/photography/" class="btn btn--primary">
