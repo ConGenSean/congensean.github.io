@@ -214,3 +214,53 @@ body.communication-page .toc a:hover,
 body.photography-page .toc a:hover {
   background-color: rgba(255, 255, 255, 0.12);
 }
+
+/* ==========================================
+   RESEARCH MAP FIXES
+   ========================================== */
+
+/* Keep the map within the Research page */
+
+#research-map {
+  width: 100%;
+  height: 400px;
+  max-width: 100%;
+  position: relative;
+  z-index: 0;
+  overflow: hidden;
+  border-radius: 10px;
+  margin: 1.5rem 0;
+}
+
+/* Prevent Leaflet map tiles from inheriting
+   Minimal Mistakes image styling */
+
+#research-map .leaflet-container img,
+#research-map .leaflet-tile,
+#research-map .leaflet-marker-icon,
+#research-map .leaflet-marker-shadow {
+  max-width: none !important;
+  max-height: none !important;
+}
+
+/* Ensure Leaflet controls stay within the map */
+
+#research-map .leaflet-control-container {
+  position: relative;
+}
+
+/* Fix popup sizing */
+
+#research-map .leaflet-popup-content {
+  max-width: 260px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 768px) {
+  #research-map {
+    height: 300px;
+  }
+}
