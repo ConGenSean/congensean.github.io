@@ -1,0 +1,65 @@
+/* Homepage two-column feature sections */
+
+.feature-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  margin: 4rem 0;
+}
+
+/* Text column */
+
+.feature-text {
+  padding: 1rem;
+}
+
+.feature-text h3 {
+  margin-top: 0;
+  font-size: 1.7rem;
+}
+
+.feature-text p {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* Image column */
+
+.feature-image img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+/* Alternate image and text placement */
+
+.feature-section.reverse .feature-image {
+  order: -1;
+}
+
+/* Mobile layout */
+
+@media (max-width: 768px) {
+
+  .feature-section {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin: 2.5rem 0;
+  }
+
+  .feature-section.reverse .feature-image {
+    order: 0;
+  }
+
+  .feature-image img {
+    height: 240px;
+  }
+
+  .feature-text {
+    padding: 0;
+  }
+
+}
