@@ -69,45 +69,31 @@
    =================================== */
 
 /* Research - Burgundy */
-.research-section {
+.feature-section.research-section {
   background-color: #4C212A;
 }
 
 /* Science Communication - Navy */
-.communication-section {
+.feature-section.communication-section {
   background-color: #01172F;
 }
 
 /* Wildlife Photography - Teal */
-.photography-section {
+.feature-section.photography-section {
   background-color: #00635D;
 }
 
-/* Shared section styling */
 .feature-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+
+  margin: 4rem 0;
+  padding: 2rem;
+
   border-radius: 12px;
   overflow: hidden;
-  padding: 2rem;
-}
-
-/* White text on coloured backgrounds */
-.feature-section .feature-text,
-.feature-section .feature-text h3,
-.feature-section .feature-text p {
-  color: #FFFFFF;
-}
-
-/* Button styling */
-.feature-section .btn {
-  background-color: #FFFFFF;
-  color: #01172F;
-  border: none;
-  font-weight: 600;
-}
-
-.feature-section .btn:hover {
-  background-color: #E8E8E8;
-  color: #01172F;
 }
 
 /* Mobile adjustments */
