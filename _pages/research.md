@@ -42,9 +42,7 @@ I am interested in the genetic and ecological consequences of urbanisation, habi
 
 **Topics:** urban evolutionary ecology; genotype-environment associations; adaptive genomic variation; species distribution modelling; climate vulnerability.
 
-## Selected research projects
-
-### Featured paper
+## Featured paper
 
 **Genomic Vulnerability of a Threatened Possum in a Biodiversity and Climate Change Hotspot**
 
