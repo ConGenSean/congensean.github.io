@@ -93,7 +93,7 @@ I'm also a proud member of the Queers in STEM network and an advocate for LGBTQI
 
   <div class="feature-image">
     <img
-      src="/assets/images/photography-feature.jpg"
+      src="/assets/images/photography-feature.JPG"
       alt="Australian wildlife photography">
   </div>
 
