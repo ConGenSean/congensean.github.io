@@ -5,7 +5,7 @@ layout: splash
 header:
   overlay_color: "#244638"
   overlay_filter: 0.35
-  overlay_image: /assets/images/home-hero.jpg
+  overlay_image: /assets/images/home-hero.JPG
   actions:
     - label: "Explore my research"
       url: /research/
