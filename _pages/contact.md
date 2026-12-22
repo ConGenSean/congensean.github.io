@@ -16,16 +16,16 @@ Lecturer
 Edith Cowan University  
 Western Australia
 
-**Email:** [Add your preferred professional email address]
+**Email:** s.buckley@ecu.edu.au
 
 <!-- Replace placeholders with verified URLs. -->
 
 **Professional profiles**
 
-- [ECU staff/research profile](#) <!-- Replace # -->
-- [Google Scholar](#) <!-- Replace # -->
-- [ORCID](#) <!-- Replace # -->
-- [LinkedIn](#) <!-- Optional; replace # or remove -->
+- [ECU staff/research profile](https://www.ecu.edu.au/schools/science/staff/profiles/lecturers/dr-sean-buckley) <!-- Replace # -->
+- [Google Scholar](https://scholar.google.com.au/citations?user=4lbh5MoAAAAJ&hl=en) <!-- Replace # -->
+- [ORCID](https://orcid.org/0000-0003-4929-6693) <!-- Replace # -->
+- [LinkedIn](https://www.linkedin.com/in/sean-buckley-b9a3a9176/) <!-- Optional; replace # or remove -->
 
 ## What are you contacting me about?
 
