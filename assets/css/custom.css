@@ -124,3 +124,93 @@ body.communication-page,
 body.photography-page {
   color: #FFFFFF;
 }
+
+/* ==========================================
+   PAGE-SPECIFIC NAVIGATION COLOURS
+   ========================================== */
+
+/* Research */
+body.research-page .masthead,
+body.research-page .greedy-nav {
+  background-color: #4C212A;
+}
+
+/* Science Communication */
+body.communication-page .masthead,
+body.communication-page .greedy-nav {
+  background-color: #01172F;
+}
+
+/* Wildlife Photography */
+body.photography-page .masthead,
+body.photography-page .greedy-nav {
+  background-color: #00635D;
+}
+
+/* Navigation text */
+body.research-page .greedy-nav a,
+body.communication-page .greedy-nav a,
+body.photography-page .greedy-nav a {
+  color: #FFFFFF;
+}
+
+/* ==========================================
+   TABLE OF CONTENTS COLOURS
+   ========================================== */
+
+/* Research */
+body.research-page .toc {
+  background-color: #4C212A;
+}
+
+/* Science Communication */
+body.communication-page .toc {
+  background-color: #01172F;
+}
+
+/* Wildlife Photography */
+body.photography-page .toc {
+  background-color: #00635D;
+}
+
+/* Table of contents text */
+body.research-page .toc,
+body.communication-page .toc,
+body.photography-page .toc {
+  color: #FFFFFF;
+}
+
+/* Table of contents links */
+body.research-page .toc a,
+body.communication-page .toc a,
+body.photography-page .toc a {
+  color: #FFFFFF;
+}
+
+/* Hover effect */
+body.research-page .toc a:hover,
+body.communication-page .toc a:hover,
+body.photography-page .toc a:hover {
+  color: #E8E8E8;
+}
+
+/* Rounded corners */
+
+.toc {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Table of contents heading */
+
+.toc__menu {
+  padding: 0.5rem;
+}
+
+/* Link hover background */
+
+body.research-page .toc a:hover,
+body.communication-page .toc a:hover,
+body.photography-page .toc a:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+}
