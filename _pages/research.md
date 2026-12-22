@@ -67,11 +67,6 @@ Research opportunities depend on project availability, supervision arrangements,
 
 [Enquire about research opportunities](/contact/){: .btn .btn--primary }
 
-## Research regions
-
-Here is a spatial view of my research, to give you an idea of the places where I work:
-
-{% include research-map.html %}
 
 ## Species I study
 
