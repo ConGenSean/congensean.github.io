@@ -95,6 +95,12 @@
     // Initial view centred on Australia
     map.setView([-30.0, 133.0], 4);
 
+     /* Recalculate map dimensions after loading */
+
+setTimeout(function () {
+  m.invalidateSize();
+}, 300);
+     
     // -----------------------------------------------------
     // 5. Add OpenStreetMap tiles
     // -----------------------------------------------------
