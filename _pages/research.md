@@ -18,13 +18,13 @@ A central aim of my work is to connect fundamental evolutionary questions with p
 
 ## Research themes
 
-### Conservation genetics and genomics
+### Applied conservation genomics
 
 **How can genetic information help us understand and conserve biodiversity?**
 
-I investigate genetic diversity, population structure, connectivity and adaptive variation to better understand the status and future prospects of wildlife populations. These approaches can help identify conservation priorities and inform management decisions.
+I investigate genetic diversity, population structure, connectivity and adaptive variation to better understand the status and future prospects of wildlife populations. These approaches can help identify conservation priorities and inform management decisions such as population prioritisation; conservation translocation and reintroductions; assessments of conservation status; and climate change-aware decision-making.
 
-**Topics:** population genomics; genetic connectivity; landscape genomics; local adaptation; conservation units.
+**Topics:** population genomics; genetic connectivity; landscape genomics; local adaptation; threatened species; reintroductions; conservation planning.
 
 ### Evolutionary biology and biogeography
 
@@ -34,7 +34,7 @@ My work explores evolutionary relationships, historical population divergence an
 
 **Topics:** phylogenetics; phylogeography; species delimitation; historical biogeography; evolutionary diversification.
 
-### Biodiversity responses to environmental change
+### Adaptation to environmental change
 
 **How do species respond to changing environments?**
 
@@ -42,75 +42,28 @@ I am interested in the genetic and ecological consequences of urbanisation, habi
 
 **Topics:** urban evolutionary ecology; genotype-environment associations; adaptive genomic variation; species distribution modelling; climate vulnerability.
 
-### Applied conservation and biodiversity management
-
-**How can evolutionary and ecological evidence support conservation action?**
-
-I seek to translate research findings into useful insights for threatened-species conservation, population restoration and biodiversity management.
-
-**Topics:** threatened species; reintroductions; conservation planning; monitoring; evidence-based management.
-
 ## Selected research projects
-
-<!-- Confirm project titles, collaborators, dates and statuses before publishing. -->
-
-### Evolutionary responses to urbanisation
-
-**Study system:** Australian urban wildlife, including *Cryptoblepharus buchananii*.
-
-Investigating how urban environmental gradients relate to population genomic variation, and whether landscape characteristics are associated with potentially adaptive genetic differences.
-
-**Methods:** population genomics, landscape analysis and genotype-environment association.
-
-### Evolutionary history of Australian freshwater fishes
-
-Investigating how historical climate and landscape processes have influenced diversification, distributions and persistence in Australian freshwater fishes, including pygmy perches.
-
-**Methods:** phylogenetics, phylogeography, species delimitation and ecological modelling.
-
-### Conservation and restoration of threatened freshwater species
-
-Exploring how scientific evidence and community partnerships can support the conservation and restoration of threatened freshwater biodiversity.
-
-**Focus:** applied conservation, reintroductions and community engagement.
-
-## Selected publications
-
-<!-- Add verified full citations and DOI links for 5-8 publications. -->
 
 ### Featured paper
 
-**Evolutionary history and climatic stability in Australian pygmy perches**
+**Genomic Vulnerability of a Threatened Possum in a Biodiversity and Climate Change Hotspot**
 
-Research exploring the historical processes underlying evolutionary divergence and persistence in Australian freshwater fishes.
+How will climate change affect one of Western Australia's most threatened mammals?
+We explored this question by examining genomic variation (DArTseq) of 411 western ringtail possums, revealing that populations in the northern parts of their range have low genetic diversity and are particularly vulnerable to future climate change. We also found that differences in climate adaptation did not explain why some previous attempts to translocate possums succeeded while others failed, but identified areas in the central southern part of their range that may offer better opportunities for future reintroductions. Our findings highlight the importance of protecting possums in urban environments and using genetic information to guide conservation efforts.
 
-[Read the paper in *Heredity*](https://www.nature.com/articles/s41437-024-00700-6)
+[Read the paper in *Molecular Ecology*](https://onlinelibrary.wiley.com/doi/10.1111/mec.70568)
 
-### Additional publications
+## Interested in studying biodiversity, evolution or conservation genetics?
 
-- **[Full citation for selected publication 2]** — [DOI or publication link]
-- **[Full citation for selected publication 3]** — [DOI or publication link]
-- **[Full citation for selected publication 4]** — [DOI or publication link]
-- **[Full citation for selected publication 5]** — [DOI or publication link]
-
-For more research writing and publication information, see [The G-cat research publications page](https://theg-cat.com/research-publications/).
-
-<!-- Add verified links: [Google Scholar](URL) | [ORCID](URL) | [Download academic CV](/assets/documents/academic-cv.pdf) -->
-
-## Prospective postgraduate students
-
-### Interested in studying biodiversity, evolution or conservation genetics?
-
-I welcome enquiries from prospective Honours, Masters and PhD students whose interests align with my research. Potential topics include:
+I welcome enquiries from prospective Masters and PhD students whose interests align with my research. Potential topics include:
 
 - Conservation genetics and genomics
-- Evolutionary responses to urbanisation
 - Landscape genomics and local adaptation
 - Phylogeography and species diversification
 - Genomics-informed conservation management
 - Biodiversity responses to environmental change
 
-When getting in touch, please include a short introduction, your academic background, a CV or transcript, and a brief description of your research interests or ideas.
+When getting in touch, please include a short introduction, your academic background, a CV or transcript, and a brief description of your research interests or ideas. Please also tell me a bit about yourself and why you're keen to work with me - I would love to get to know you first!
 
 Research opportunities depend on project availability, supervision arrangements, university admission requirements and funding.
 
@@ -118,9 +71,9 @@ Research opportunities depend on project availability, supervision arrangements,
 
 ## Research regions
 
-#Explore approximate geographic regions associated with my research. These markers do not identify exact field sampling locations.
+Here is a spatial view of my research, to give you an idea of the places where I work:
 
-#{% include research-map.html %}
+{% include research-map.html %}
 
 ## Species I study
 
