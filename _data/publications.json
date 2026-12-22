@@ -1,10 +1,86 @@
 [
   {
-    "title": "Research on evolutionary history and climatic stability in Australian pygmy perches",
+    "title": "Genomic Vulnerability of a Threatened Possum in a Biodiversity and Climate Change Hotspot",
+    "year": 2026,
+    "journal": "Molecular Ecology",
+    "doi": "10.1111/mec.70568",
+    "url": "https://doi.org/10.1111/mec.70568"
+  },
+  {
+    "title": "Digest: Between yellow and orange: genomics of hybridization in Colias butterflies",
+    "year": 2026,
+    "journal": "Evolution",
+    "doi": "10.1093/evolut/qpag099",
+    "url": "https://doi.org/10.1093/evolut/qpag099"
+  },
+  {
+    "title": "Turning Back the Clock: How Genetics is Helping us Bring Back Lost Species",
+    "year": 2026,
+    "journal": "Frontiers for Young Minds",
+    "doi": "10.3389/frym.2026.1605836",
+    "url": "https://doi.org/10.3389/frym.2026.1605836"
+  },
+  {
+    "title": "Data from: Long-term climatic stability drives accumulation and maintenance of divergent lineages in a temperate biodiversity hotspot",
+    "year": 2025,
+    "journal": "Murdoch University Research Portal",
+    "doi": "10.5061/dryad.4mw6m90g1",
+    "url": "https://doi.org/10.5061/dryad.4mw6m90g1"
+  },
+  {
+    "title": "Species delineation, phylogeography and conservation of temperate perches (Actinopterygii: Percichthyidae) from an endemism and climate change hotspot",
+    "year": 2025,
+    "journal": "Marine and Freshwater Research",
+    "doi": "10.1071/mf24257",
+    "url": "https://doi.org/10.1071/mf24257"
+  },
+  {
+    "title": "Digest: A mosaic of genomic ancestries paints Iberian broom hare genomes",
+    "year": 2025,
+    "journal": "Evolution",
+    "doi": "10.1093/evolut/qpaf144",
+    "url": "https://doi.org/10.1093/evolut/qpaf144"
+  },
+  {
+    "title": "Learning From the Past, Adapting to the Future: Experimental Approaches in Conservation Translocations",
+    "year": 2025,
+    "journal": "Animal Conservation",
+    "doi": "10.1111/acv.13020",
+    "url": "https://doi.org/10.1111/acv.13020"
+  },
+  {
+    "title": "‘Things started to look dire’: our deep dive into past climates sounds a warning for this unique corner of Australia",
+    "year": 2024,
+    "journal": "The Conversation",
+    "doi": "10.64628/aa.xjdp9q7g9",
+    "url": "https://doi.org/10.64628/aa.xjdp9q7g9"
+  },
+  {
+    "title": "Long-term climatic stability drives accumulation and maintenance of divergent freshwater fish lineages in a temperate biodiversity hotspot",
     "year": 2024,
     "journal": "Heredity",
     "doi": "10.1038/s41437-024-00700-6",
-    "url": "https://www.nature.com/articles/s41437-024-00700-6",
-    "note": "Featured publication; replace the descriptive title with the verified full citation."
+    "url": "https://doi.org/10.1038/s41437-024-00700-6"
+  },
+  {
+    "title": "How a long-lost fish species was brought back to Bendigo",
+    "year": 2024,
+    "journal": "The Conversation",
+    "doi": "10.64628/aa.wvxmw5ewc",
+    "url": "https://doi.org/10.64628/aa.wvxmw5ewc"
+  },
+  {
+    "title": "A community‐driven captive‐breeding and reintroduction program maintains genetic diversity in a threatened freshwater fish",
+    "year": 2023,
+    "journal": "Conservation Science and Practice",
+    "doi": "10.1111/csp2.13054",
+    "url": "https://doi.org/10.1111/csp2.13054"
+  },
+  {
+    "title": "Variation in intraspecific demography drives localised concordance but species-wide discordance in response to past climatic change",
+    "year": 2022,
+    "journal": "BMC Ecology and Evolution",
+    "doi": "10.1186/s12862-022-01990-2",
+    "url": "https://doi.org/10.1186/s12862-022-01990-2"
   }
 ]
