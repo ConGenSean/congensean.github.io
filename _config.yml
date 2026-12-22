@@ -13,11 +13,11 @@
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: "Sean Buckley"
-name: "Sean Buckley"
+title: "Dr. Sean Buckley"
+name: "Dr. Sean Buckley"
 email: "s.buckley@ecu.edu.au"
 description: >-
-  Personal research website of Dr Sean Buckley,
+  Personal research website of Dr. Sean Buckley,
   conservation geneticist and evolutionary biologist
   at Edith Cowan University, Western Australia.
   Exploring biodiversity, evolution, conservation
@@ -59,7 +59,7 @@ plugins:
   - jekyll-include-cache
 
 author:
-  name   : "Sean Buckley"
+  name   : "Dr. Sean Buckley"
   avatar : "/assets/images/SB_Headshot_ECU_Website.png"
   bio    : "Conservation and ecological geneticist with a focus on applying evolutionary and genomic research to conservation management of biodiversity. Focus on using genomic tools to address real-world conservation challenges."
   links:
