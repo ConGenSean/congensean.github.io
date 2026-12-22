@@ -60,17 +60,3 @@ I'm happy to hear from prospective research students, potential collaborators an
 ## Latest from The G-cat
 
 {% include blog-feed.html %}
-
-## Markdown Test
-
-This is a normal paragraph.
-
-**This text should be bold.**
-
-*This text should be italic.*
-
-- First item
-- Second item
-- Third item
-
-/research/{: .btn .btn--primary }
