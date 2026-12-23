@@ -20,11 +20,11 @@ I'm passionate about communicating science through writing, storytelling, teachi
 
 I enjoy finding accessible ways to explain complex ideas in evolution, genetics, ecology and conservation. Narrative storytelling is a particular interest: a well-told story can provide context, help readers connect with a problem and make research more memorable.
 
-### The G-cat
+### The G-CAT
 
-[The G-cat](https://theg-cat.com/) is my personal science blog, covering conservation, ecology, evolution and genetics through articles and commentary.
+[The G-CAT](https://theg-cat.com/) is my personal science blog, covering conservation, ecology, evolution and genetics through articles and commentary.
 
-[Visit The G-cat ↗](https://theg-cat.com/){: .btn .btn--primary }
+[Visit The G-CAT ↗](https://theg-cat.com/){: .btn .btn--primary }
 
 ## Public engagement and outreach
 
@@ -36,41 +36,45 @@ I am interested in engaging audiences beyond academia through activities such as
 - Citizen science and public participation
 - Media interviews and accessible research commentary
 
-<!-- Add confirmed events, dates, partner organisations, photographs and links here. -->
-
 ## Science education and creative communication
 
 My communication interests also include the use of popular culture, visual media and creative teaching approaches to explore scientific concepts. For example, fictional biodiversity in games such as *Pikmin* can provide a starting point for conversations about classification, evolution and ecological relationships.
 
-## Selected communication activities
+## Latest news and outreach
 
-<!-- Replace placeholders with 3-6 documented activities. -->
+### [60 Seconds with a Scientist](https://www.youtube.com/watch?v=uysoQgbk8_4)
 
-### [Featured public talk or event]
+**Edith Cowan University YouTube**
+**Date:** 01/09/2026
 
-**Audience:** [Audience]  
-**Date:** [Month Year]
+Short video describing what inspired me to pursue a career in conservation genetics, biodiversity, and some of my recent research.
 
-[Two or three sentences describing the activity, key message and outcome.]
+### Application for the ABC Top 5 Media Residency Program
 
-### [Featured outreach or education project]
+**My LinkedIn**
+**Date:** 31/05/2026
 
-**Partners:** [Organisations, if applicable]  
-**Date:** [Month Year]
+As part of an application for the 2026 ABC Top 5 Media Residency program, I created a two minute video describing myself, my research, and one of our current research programs on genetic monitoring of an urban translocation of an endemic marsupial, the quenda. While ultimately unsuccessful, I am really proud of how it turned out!
 
-[Brief description and link to materials, coverage or photographs.]
+### Urban Refuges for Wildlife: A Question of Quenda
 
-### [Featured writing or media contribution]
+**Pint of Science 2026**
+**Date:** 19/05/2026
 
-[Brief description and link to the article, interview or resource.]
+Public presentation as part of the Pint of Science festival, sharing some of our latest research on genetic monitoring of an urban translocation of an endemic marsupial, the quenda, at Craigie Bushland.
 
-## Speaking, outreach and collaboration
+### Future Science Talks: Comedy Edition
 
-### Let's talk science
+**Perth Comedy Festival and International Congress for Conservation Biology 2025**
+**Date:** 26/04/2025 and 18/06/2025
+
+Stand-up comedy set about myself, my research, and our work on the genetics of a conservation reintroduction of the threatened southern pygmy perch in Bendigo, Victoria. A recording of the set (from the Perth show) is [available here.](https://www.youtube.com/watch?v=U8wVLklCkeQ)
+
+### Let's talk science!
 
 Are you organising a science event, school program, community activity or public engagement initiative?
 
-I welcome enquiries from schools, community organisations, conservation groups, industry partners and event organisers about opportunities to communicate topics including:
+I am always open to any enquiries from schools, community organisations, conservation groups, industry partners and event organisers about opportunities to present and communicate on a range of topics, including:
 
 - Biodiversity and conservation
 - Evolution and genetics
