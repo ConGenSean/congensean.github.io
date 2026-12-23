@@ -45,6 +45,7 @@ My communication interests also include the use of popular culture, visual media
 ### [60 Seconds with a Scientist](https://www.youtube.com/watch?v=uysoQgbk8_4)
 
 **Edith Cowan University YouTube**
+
 **Date:** 01/09/2026
 
 Short video describing what inspired me to pursue a career in conservation genetics, biodiversity, and some of my recent research.
@@ -52,6 +53,7 @@ Short video describing what inspired me to pursue a career in conservation genet
 ### Application for the ABC Top 5 Media Residency Program
 
 **My LinkedIn**
+
 **Date:** 31/05/2026
 
 As part of an application for the 2026 ABC Top 5 Media Residency program, I created a two minute video describing myself, my research, and one of our current research programs on genetic monitoring of an urban translocation of an endemic marsupial, the quenda. While ultimately unsuccessful, I am really proud of how it turned out!
@@ -59,6 +61,7 @@ As part of an application for the 2026 ABC Top 5 Media Residency program, I crea
 ### Urban Refuges for Wildlife: A Question of Quenda
 
 **Pint of Science 2026**
+
 **Date:** 19/05/2026
 
 Public presentation as part of the Pint of Science festival, sharing some of our latest research on genetic monitoring of an urban translocation of an endemic marsupial, the quenda, at Craigie Bushland.
@@ -66,6 +69,7 @@ Public presentation as part of the Pint of Science festival, sharing some of our
 ### Future Science Talks: Comedy Edition
 
 **Perth Comedy Festival and International Congress for Conservation Biology 2025**
+
 **Date:** 26/04/2025 and 18/06/2025
 
 Stand-up comedy set about myself, my research, and our work on the genetics of a conservation reintroduction of the threatened southern pygmy perch in Bendigo, Victoria. A recording of the set (from the Perth show) is [available here.](https://www.youtube.com/watch?v=U8wVLklCkeQ)
