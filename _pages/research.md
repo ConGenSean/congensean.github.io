@@ -72,6 +72,6 @@ Research opportunities depend on project availability, supervision arrangements,
 
 {% include species-cards.html %}
 
-## Recent publications and research attention
+## Recent publications
 
 {% include publications-widget.html %}
