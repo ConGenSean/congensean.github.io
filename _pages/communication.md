@@ -26,6 +26,8 @@ I enjoy finding accessible ways to explain complex ideas in evolution, genetics,
 
 [Visit The G-CAT ↗](https://theg-cat.com/){: .btn .btn--primary }
 
+{% include blog-feed.html %}
+
 ## Public engagement and outreach
 
 I am interested in engaging audiences beyond academia through activities such as:
@@ -74,7 +76,7 @@ Public presentation as part of the Pint of Science festival, sharing some of our
 
 Stand-up comedy set about myself, my research, and our work on the genetics of a conservation reintroduction of the threatened southern pygmy perch in Bendigo, Victoria. A recording of the set (from the Perth show) is [available here.](https://www.youtube.com/watch?v=U8wVLklCkeQ)
 
-### Let's talk science!
+## Let's talk science!
 
 Are you organising a science event, school program, community activity or public engagement initiative?
 
@@ -90,7 +92,3 @@ I am always open to any enquiries from schools, community organisations, conserv
 Please include your organisation, intended audience, proposed activity, location and preferred date when enquiring.
 
 [Enquire about science communication](/contact/){: .btn .btn--primary }
-
-## Recent blog articles
-
-{% include blog-feed.html %}
