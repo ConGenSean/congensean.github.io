@@ -98,12 +98,6 @@ I'm also a proud member of the Queers in STEM network and an advocate for LGBTQI
   </div>
 </div>
 
-## Featured work
-
-- **Research highlight:** Understanding the evolutionary history and persistence of Australian pygmy perches. [Read a related publication](https://www.nature.com/articles/s41437-024-00700-6).
-- **Conservation highlight:** Research and community action supporting the restoration of threatened freshwater fishes. [Read more on The G-cat](https://theg-cat.com/2024/01/12/reviving-rivers-a-community-led-tale-of-fish-conservation/).
-- **Science writing:** Explore commentary on biodiversity, conservation, ecology and evolution at [The G-cat](https://theg-cat.com/).
-
 ## Get in touch!
 
 I'm happy to hear from prospective research students, potential collaborators and organisations interested in science communication or outreach.
