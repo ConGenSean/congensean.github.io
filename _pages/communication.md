@@ -14,11 +14,17 @@ toc_sticky: true
 
 Scientific research has enormous potential to inform how we understand and interact with the natural world. But its impact depends on more than producing new knowledge: scientific ideas also need to reach people in ways that are clear, engaging and relevant.
 
-I'm passionate about communicating science through writing, storytelling, teaching and public engagement. My aim is to encourage curiosity, foster appreciation of biodiversity and help connect scientific evidence with conservation conversations.
+I'm passionate about communicating science through writing, storytelling, teaching and public engagement. My aim is to encourage curiosity, foster appreciation of biodiversity and help connect scientific evidence with conservation actions.
+
+  <div class="feature-image">
+    <img
+      src="/assets/images/me-presenting.jpg"
+      alt="Dr. Buckley presenting his stand up comedy set at ICCB 2025.">
+  </div>
 
 ## Science writing and storytelling
 
-I enjoy finding accessible ways to explain complex ideas in evolution, genetics, ecology and conservation. Narrative storytelling is a particular interest: a well-told story can provide context, help readers connect with a problem and make research more memorable.
+I enjoy finding accessible ways to explain complex ideas in evolution, genetics, ecology and conservation. I tend to take a narrative storytelling approach to scientific communication, building creative and engaging stories to demonstrate and teach science; showcase and highlight the incredible biodiversity on Earth; and encourage and foster engagement and participation in citizen science and local conservation actions.
 
 ### The G-CAT
 
@@ -51,8 +57,8 @@ My communication interests also include the use of popular culture, visual media
 **Date:** 01/09/2026
 
 Short video describing what inspired me to pursue a career in conservation genetics, biodiversity, and some of my recent research.
-
-### Application for the ABC Top 5 Media Residency Program
+  
+### [Application for the ABC Top 5 Media Residency Program](https://lnkd.in/p/gm8fwky2)
 
 **My LinkedIn**
 
@@ -68,14 +74,26 @@ As part of an application for the 2026 ABC Top 5 Media Residency program, I crea
 
 Public presentation as part of the Pint of Science festival, sharing some of our latest research on genetic monitoring of an urban translocation of an endemic marsupial, the quenda, at Craigie Bushland.
 
+  <div class="feature-image">
+    <img
+      src="/assets/images/communication-feature.jpg"
+      alt="Dr. Buckley presenting his research on quenda in Craigie Bushland at Pint of Science 2026.">
+  </div>
+  
 ### Future Science Talks: Comedy Edition
 
-**Perth Comedy Festival and International Congress for Conservation Biology 2025**
+**[Perth Comedy Festival](https://www.youtube.com/watch?v=U8wVLklCkeQ) and International Congress for Conservation Biology 2025**
 
 **Date:** 26/04/2025 and 18/06/2025
 
-Stand-up comedy set about myself, my research, and our work on the genetics of a conservation reintroduction of the threatened southern pygmy perch in Bendigo, Victoria. A recording of the set (from the Perth show) is [available here.](https://www.youtube.com/watch?v=U8wVLklCkeQ)
+Stand-up comedy set about myself, my research, and our work on the genetics of a conservation reintroduction of the threatened southern pygmy perch in Bendigo, Victoria.
 
+  <div class="feature-image">
+    <img
+      src="/assets/images/me-iccb-comedy.jpg"
+      alt="Dr. Buckley delivering his stand-up comedy set at ICCB 2025.">
+  </div>
+  
 ## Let's talk science!
 
 Are you organising a science event, school program, community activity or public engagement initiative?
