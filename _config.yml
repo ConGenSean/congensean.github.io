@@ -25,6 +25,7 @@ description: >-
 github_username: ConGenSean
 minimal_mistakes_skin: "dark"
 search: true
+inaturalist_username: "seanpai"
 
 # Build settings
 markdown: kramdown
