@@ -6,7 +6,7 @@ username = os.environ.get('INATURALIST_USERNAME', '').strip()
 output = Path(__file__).resolve().parents[1] / '_data' / 'inaturalist_observations.json'
 if not username:
     raise SystemExit('Set repository Actions variable INATURALIST_USERNAME before running.')
-params = urllib.parse.urlencode({'user_id': username, 'photos': 'true', 'per_page': 60,
+params = urllib.parse.urlencode({'user_id': username, 'photos': 'true', 'per_page': 20,
                                  'order_by': 'created_at', 'order': 'desc'})
 url = 'https://api.inaturalist.org/v1/observations?' + params
 req = urllib.request.Request(url, headers={'User-Agent': 'SeanBuckleyResearchWebsite/1.0', 'Accept': 'application/json'})
@@ -42,5 +42,5 @@ for obs in data.get('results', []):
     })
 if not records:
     raise SystemExit('No public observations with photos returned; existing data retained.')
-output.write_text(json.dumps(records[:48], ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-print(f'Updated {len(records[:48])} observations for {username}')
+output.write_text(json.dumps(records[:20], ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+print(f'Updated {len(records[:20])} observations for {username}')
