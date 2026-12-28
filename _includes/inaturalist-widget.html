@@ -1,8 +1,13 @@
 <section class="inat-widget" id="inat-gallery" aria-label="My iNaturalist observations">
   <div class="inat-controls"><label for="inat-group">Wildlife group</label><select id="inat-group"><option value="all">All groups</option></select></div>
   <div id="inat-cards" class="inat-grid" aria-live="polite"></div>
+  <nav id="inat-pagination" class="inat-pagination" aria-label="iNaturalist gallery pages" hidden>
+    <button id="inat-prev" type="button">← Previous</button>
+    <span id="inat-status" role="status" aria-live="polite"></span>
+    <button id="inat-next" type="button">Next →</button>
+  </nav>
   {% if site.inaturalist_username %}<p><a href="https://www.inaturalist.org/people/{{ site.inaturalist_username | url_encode }}" target="_blank" rel="noopener noreferrer">View all my observations on iNaturalist ↗</a></p>{% endif %}
 </section>
 <script type="application/json" id="inat-data">{{ site.data.inaturalist_observations | jsonify }}</script>
 <link rel="stylesheet" href="{{ '/assets/css/inaturalist.css' | relative_url }}">
-<script src="{{ '/assets/js/inaturalist.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/inaturalist.js' | relative_url }}?v=2" defer></script>
