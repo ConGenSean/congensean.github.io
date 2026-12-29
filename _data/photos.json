@@ -1,1 +1,462 @@
-[]
+[
+  {
+    "src": "/assets/images/photography/originals/australian-painted-lady.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/australian-painted-lady-thumb.webp",
+    "full_src": "/assets/images/photography/originals/australian-painted-lady.jpg",
+    "species": "Australian painted lady",
+    "group": "Lepidoptera",
+    "location": "Western Australia",
+    "year": "2024",
+    "alt": "Australian painted lady photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/australian-pelican.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/australian-pelican-thumb.webp",
+    "full_src": "/assets/images/photography/originals/australian-pelican.jpg",
+    "species": "Australian pelican",
+    "group": "Birds",
+    "location": "Western Australia",
+    "year": "2026",
+    "alt": "Australian pelican photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/black-flying-fox.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/black-flying-fox-thumb.webp",
+    "full_src": "/assets/images/photography/originals/black-flying-fox.jpg",
+    "species": "Black flying fox",
+    "group": "Mammals",
+    "location": "Northern Territory",
+    "year": "2020",
+    "alt": "Black flying fox photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/buchanans-snake-eyed-skink.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/buchanans-snake-eyed-skink-thumb.webp",
+    "full_src": "/assets/images/photography/originals/buchanans-snake-eyed-skink.jpg",
+    "species": "Buchanans snake eyed skink",
+    "group": "Reptiles",
+    "location": "Western Australia",
+    "year": "2024",
+    "alt": "Buchanans snake eyed skink photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/comb-crested-jacana.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/comb-crested-jacana-thumb.webp",
+    "full_src": "/assets/images/photography/originals/comb-crested-jacana.jpg",
+    "species": "Comb crested jacana",
+    "group": "Birds",
+    "location": "Northern Territory",
+    "year": "2020",
+    "alt": "Comb crested jacana photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/common-crow.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/common-crow-thumb.webp",
+    "full_src": "/assets/images/photography/originals/common-crow.jpg",
+    "species": "Common crow",
+    "group": "Lepidoptera",
+    "location": "Queensland",
+    "year": "2019",
+    "alt": "Common crow photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/crested-pigeon.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/crested-pigeon-thumb.webp",
+    "full_src": "/assets/images/photography/originals/crested-pigeon.jpg",
+    "species": "Crested pigeon",
+    "group": "Birds",
+    "location": "South Australia",
+    "year": "2021",
+    "alt": "Crested pigeon photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/crimson-rosella.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/crimson-rosella-thumb.webp",
+    "full_src": "/assets/images/photography/originals/crimson-rosella.jpg",
+    "species": "Crimson rosella",
+    "group": "Birds",
+    "location": "Queensland",
+    "year": "2025",
+    "alt": "Crimson rosella photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/eastern-rosella.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/eastern-rosella-thumb.webp",
+    "full_src": "/assets/images/photography/originals/eastern-rosella.jpg",
+    "species": "Eastern rosella",
+    "group": "Birds",
+    "location": "South Australia",
+    "year": "2021",
+    "alt": "Eastern rosella photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/golden-whistler.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/golden-whistler-thumb.webp",
+    "full_src": "/assets/images/photography/originals/golden-whistler.jpg",
+    "species": "Golden whistler",
+    "group": "Birds",
+    "location": "South Australia",
+    "year": "2021",
+    "alt": "Golden whistler photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/gray-fantail.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/gray-fantail-thumb.webp",
+    "full_src": "/assets/images/photography/originals/gray-fantail.jpg",
+    "species": "Gray fantail",
+    "group": "Birds",
+    "location": "Western Australia",
+    "year": "2025",
+    "alt": "Gray fantail photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/gull.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/gull-thumb.webp",
+    "full_src": "/assets/images/photography/originals/gull.jpg",
+    "species": "Gull",
+    "group": "Birds",
+    "location": "Scandinavia",
+    "year": "2018",
+    "alt": "Gull photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/humpback-whale.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/humpback-whale-thumb.webp",
+    "full_src": "/assets/images/photography/originals/humpback-whale.jpg",
+    "species": "Humpback whale",
+    "group": "Mammals",
+    "location": "Western Australia",
+    "year": "2022",
+    "alt": "Humpback whale photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/juvenile-eastern-yellow-robin.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/juvenile-eastern-yellow-robin-thumb.webp",
+    "full_src": "/assets/images/photography/originals/juvenile-eastern-yellow-robin.jpg",
+    "species": "Eastern yellow robin",
+    "group": "Birds",
+    "location": "Queensland",
+    "year": "2025",
+    "alt": "Juvenile eastern yellow robin photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/lewins-honeyeater.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/lewins-honeyeater-thumb.webp",
+    "full_src": "/assets/images/photography/originals/lewins-honeyeater.jpg",
+    "species": "Lewins honeyeater",
+    "group": "Birds",
+    "location": "Queensland",
+    "year": "2025",
+    "alt": "Lewins honeyeater photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/little-pied-cormorant-2.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/little-pied-cormorant-2-thumb.webp",
+    "full_src": "/assets/images/photography/originals/little-pied-cormorant-2.jpg",
+    "species": "Little pied cormorant",
+    "group": "Birds",
+    "location": "South Australia",
+    "year": "2021",
+    "alt": "Little pied cormorant photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/little-pied-cormorant.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/little-pied-cormorant-thumb.webp",
+    "full_src": "/assets/images/photography/originals/little-pied-cormorant.jpg",
+    "species": "Little pied cormorant",
+    "group": "Birds",
+    "location": "Western Australia",
+    "year": "2024",
+    "alt": "Little pied cormorant photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/moss.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/moss-thumb.webp",
+    "full_src": "/assets/images/photography/originals/moss.jpg",
+    "species": "Moss",
+    "group": "Plants",
+    "location": "Western Australia",
+    "year": "2025",
+    "alt": "Moss photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/motorbike-frog.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/motorbike-frog-thumb.webp",
+    "full_src": "/assets/images/photography/originals/motorbike-frog.jpg",
+    "species": "Motorbike frog",
+    "group": "Frogs",
+    "location": "Western Australia",
+    "year": "2023",
+    "alt": "Motorbike frog photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/olive-oriole.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/olive-oriole-thumb.webp",
+    "full_src": "/assets/images/photography/originals/olive-oriole.jpg",
+    "species": "Olive oriole",
+    "group": "Birds",
+    "location": "Northern Territory",
+    "year": "2020",
+    "alt": "Olive oriole photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/pied-oystercatcher.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/pied-oystercatcher-thumb.webp",
+    "full_src": "/assets/images/photography/originals/pied-oystercatcher.jpg",
+    "species": "Pied oystercatcher",
+    "group": "Birds",
+    "location": "Western Australia",
+    "year": "2022",
+    "alt": "Pied oystercatcher photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/purple-tassel.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/purple-tassel-thumb.webp",
+    "full_src": "/assets/images/photography/originals/purple-tassel.jpg",
+    "species": "Purple tassel",
+    "group": "Plants",
+    "location": "Western Australia",
+    "year": "2025",
+    "alt": "Purple tassel photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/quenda.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/quenda-thumb.webp",
+    "full_src": "/assets/images/photography/originals/quenda.jpg",
+    "species": "Quenda",
+    "group": "Mammals",
+    "location": "Western Australia",
+    "year": "2025",
+    "alt": "Quenda photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/quokka.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/quokka-thumb.webp",
+    "full_src": "/assets/images/photography/originals/quokka.jpg",
+    "species": "Quokka",
+    "group": "Mammals",
+    "location": "Western Australia",
+    "year": "2022",
+    "alt": "Quokka photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/rakali.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/rakali-thumb.webp",
+    "full_src": "/assets/images/photography/originals/rakali.jpg",
+    "species": "Rakali",
+    "group": "Mammals",
+    "location": "South Australia",
+    "year": "2021",
+    "alt": "Rakali photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/red-squirrel.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/red-squirrel-thumb.webp",
+    "full_src": "/assets/images/photography/originals/red-squirrel.jpg",
+    "species": "Red squirrel",
+    "group": "Mammals",
+    "location": "Scandinavia",
+    "year": "2018",
+    "alt": "Red squirrel photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/red-winged-fairywren-2.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/red-winged-fairywren-2-thumb.webp",
+    "full_src": "/assets/images/photography/originals/red-winged-fairywren-2.jpg",
+    "species": "Red winged fairywren",
+    "group": "Birds",
+    "location": "Western Australia",
+    "year": "2022",
+    "alt": "Red winged fairywren photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/red-winged-fairywren.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/red-winged-fairywren-thumb.webp",
+    "full_src": "/assets/images/photography/originals/red-winged-fairywren.jpg",
+    "species": "Red winged fairywren",
+    "group": "Birds",
+    "location": "Western Australia",
+    "year": "2026",
+    "alt": "Red winged fairywren photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/scarlet-grevillea.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/scarlet-grevillea-thumb.webp",
+    "full_src": "/assets/images/photography/originals/scarlet-grevillea.jpg",
+    "species": "Scarlet grevillea",
+    "group": "Plants",
+    "location": "Western Australia",
+    "year": "2025",
+    "alt": "Scarlet grevillea photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/scarlet-robin.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/scarlet-robin-thumb.webp",
+    "full_src": "/assets/images/photography/originals/scarlet-robin.jpg",
+    "species": "Scarlet robin",
+    "group": "Birds",
+    "location": "Western Australia",
+    "year": "2025",
+    "alt": "Scarlet robin photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/shining-flycatcher.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/shining-flycatcher-thumb.webp",
+    "full_src": "/assets/images/photography/originals/shining-flycatcher.jpg",
+    "species": "Shining flycatcher",
+    "group": "Birds",
+    "location": "Northern Territory",
+    "year": "2020",
+    "alt": "Shining flycatcher photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/silvereye.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/silvereye-thumb.webp",
+    "full_src": "/assets/images/photography/originals/silvereye.jpg",
+    "species": "Silvereye",
+    "group": "Birds",
+    "location": "Western Australia",
+    "year": "2025",
+    "alt": "Silvereye photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/slender-tree-frog.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/slender-tree-frog-thumb.webp",
+    "full_src": "/assets/images/photography/originals/slender-tree-frog.jpg",
+    "species": "Slender tree frog",
+    "group": "Frogs",
+    "location": "Western Australia",
+    "year": "2026",
+    "alt": "Slender tree frog photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/small-green-banded-blue.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/small-green-banded-blue-thumb.webp",
+    "full_src": "/assets/images/photography/originals/small-green-banded-blue.jpg",
+    "species": "Small green banded blue",
+    "group": "Lepidoptera",
+    "location": "Queensland",
+    "year": "2025",
+    "alt": "Small green banded blue photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/sparrow.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/sparrow-thumb.webp",
+    "full_src": "/assets/images/photography/originals/sparrow.jpg",
+    "species": "Sparrow",
+    "group": "Birds",
+    "location": "Scandinavia",
+    "year": "2018",
+    "alt": "Sparrow photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/splendid-fairwren-2.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/splendid-fairwren-2-thumb.webp",
+    "full_src": "/assets/images/photography/originals/splendid-fairwren-2.jpg",
+    "species": "Splendid fairwren",
+    "group": "Birds",
+    "location": "Queensland",
+    "year": "2025",
+    "alt": "Splendid fairwren photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/splendid-fairywren.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/splendid-fairywren-thumb.webp",
+    "full_src": "/assets/images/photography/originals/splendid-fairywren.jpg",
+    "species": "Splendid fairywren",
+    "group": "Birds",
+    "location": "Queensland",
+    "year": "2025",
+    "alt": "Splendid fairywren photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/stoat.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/stoat-thumb.webp",
+    "full_src": "/assets/images/photography/originals/stoat.jpg",
+    "species": "Stoat",
+    "group": "Mammals",
+    "location": "Scandinavia",
+    "year": "2018",
+    "alt": "Stoat photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/superb-fairywren.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/superb-fairywren-thumb.webp",
+    "full_src": "/assets/images/photography/originals/superb-fairywren.jpg",
+    "species": "Superb fairywren",
+    "group": "Birds",
+    "location": "Western Australia",
+    "year": "2025",
+    "alt": "Superb fairywren photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/varied-eggfly.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/varied-eggfly-thumb.webp",
+    "full_src": "/assets/images/photography/originals/varied-eggfly.jpg",
+    "species": "Varied eggfly",
+    "group": "Lepidoptera",
+    "location": "Queensland",
+    "year": "2024",
+    "alt": "Varied eggfly photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/western-gray-kangaroo-2.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/western-gray-kangaroo-2-thumb.webp",
+    "full_src": "/assets/images/photography/originals/western-gray-kangaroo-2.jpg",
+    "species": "Western gray kangaroo",
+    "group": "Mammals",
+    "location": "Western Australia",
+    "year": "2022",
+    "alt": "Western gray kangaroo photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/western-gray-kangaroo.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/western-gray-kangaroo-thumb.webp",
+    "full_src": "/assets/images/photography/originals/western-gray-kangaroo.jpg",
+    "species": "Western gray kangaroo",
+    "group": "Mammals",
+    "location": "Western Australia",
+    "year": "2026",
+    "alt": "Western gray kangaroo photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/western-ringtail-possum.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/western-ringtail-possum-thumb.webp",
+    "full_src": "/assets/images/photography/originals/western-ringtail-possum.jpg",
+    "species": "Western ringtail possum",
+    "group": "Mammals",
+    "location": "Western Australia",
+    "year": "2022",
+    "alt": "Western ringtail possum photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/western-spinebill.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/western-spinebill-thumb.webp",
+    "full_src": "/assets/images/photography/originals/western-spinebill.jpg",
+    "species": "Western spinebill",
+    "group": "Birds",
+    "location": "Western Australia",
+    "year": "2022",
+    "alt": "Western spinebill photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/white-breated-robin.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/white-breated-robin-thumb.webp",
+    "full_src": "/assets/images/photography/originals/white-breated-robin.jpg",
+    "species": "White breated robin",
+    "group": "Birds",
+    "location": "Western Australia",
+    "year": "2026",
+    "alt": "White breated robin photographed in the wild"
+  },
+  {
+    "src": "/assets/images/photography/originals/white-browed-scrubwren.jpg",
+    "thumbnail": "/assets/images/photography/thumbnails/white-browed-scrubwren-thumb.webp",
+    "full_src": "/assets/images/photography/originals/white-browed-scrubwren.jpg",
+    "species": "White browed scrubwren",
+    "group": "Birds",
+    "location": "Queensland",
+    "year": "2025",
+    "alt": "White browed scrubwren photographed in the wild"
+  }
+]
