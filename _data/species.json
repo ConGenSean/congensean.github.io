@@ -1,14 +1,90 @@
 [
   {
-    "name": "Cryptoblepharus buchananii",
-    "label": "Buchanan\u2019s snake-eyed skink",
-    "description": "A study system for investigating genomic variation along urban environmental gradients.",
-    "link": "/research/"
+    "common_name": "Mala",
+    "scientific_name": "Lagorchestes hirsutus",
+    "image": "/assets/images/research/species/mala.jpg",
+    "alt": "Rufous hare wallabies at Newhaven Sanctuary.",
+    "credit": "Wayne Lawler/AWC",
+    "credit_url": "https://www.australianwildlife.org/animals/mala",
+    "description": "Investigating genetic mixing in a translocated composite population at Newhaven Sanctuary.",
+    "link": "https://www.australianwildlife.org/news-and-resources/news/historic-final-homecoming-for-central-australias-endangered-mala",
+    "link_label": "Read more about the translocation →"
   },
   {
-    "name": "Australian pygmy perches",
-    "label": "Freshwater fishes",
-    "description": "Study systems for evolutionary history, biodiversity persistence and applied conservation.",
-    "link": "https://theg-cat.com/research-publications/"
-  }
+    "common_name": "Corellas",
+    "scientific_name": "Corella spp.",
+    "image": "/assets/images/research/species/corella.jpg",
+    "alt": "A pair of preening little corellas in a tree.",
+    "credit": "Sean Buckley",
+    "credit_url": "https://inaturalist.ala.org.au/observations/333133576",
+    "description": "Investigating hybridisation and gene flow in the Western Australian wheatbelt.",
+    "link": "https://www.wheatbeltnrm.org.au/projects/discovering-the-ecology-of-wheatbelt-corellas",
+    "link_label": "Learn more about the project →"
+  },
+  {
+    "common_name": "Quenda",
+    "scientific_name": "Isoodon fusciventer",
+    "image": "/assets/images/research/species/quenda.jpg",
+    "alt": "A damp quenda in lush grass in Mandurah.",
+    "credit": "Sean Buckley",
+    "credit_url": "https://inaturalist.ala.org.au/observations/305177008",
+    "description": "Long-term genetic monitoring of an urban translocation in Craigie Bushland.",
+    "link": "https://www.linkedin.com/feed/update/urn:li:activity:7466701632571875328/",
+    "link_label": "Hear more about the research →"
+  },
+  {
+    "common_name": "Buchanan's snake-eyed skink",
+    "scientific_name": "Cryptoblepharus buchananii",
+    "image": "/assets/images/research/species/buchanans-snake-eyed-skink.jpg",
+    "alt": "A skink perched on the side of burnt grass tree stump.",
+    "credit": "Sean Buckley",
+    "credit_url": "https://inaturalist.ala.org.au/observations/270139848",
+    "description": "Exploring genetic diversity, connectivity and adaptation to urban environments in Perth.",
+    "link": "",
+    "link_label": "Stay tuned!"
+  },
+  {
+    "common_name": "Western ringtail possum",
+    "scientific_name": "Pseudocheirus occidentalis",
+    "image": "/assets/images/research/species/western-ringtail-possum.jpg",
+    "alt": "A western ringtail possum perched in a peppermint tree.",
+    "credit": "Sean Buckley",
+    "credit_url": "",
+    "description": "Investigating adaptation to climate and vulnerability to climate change.",
+    "link": "https://onlinelibrary.wiley.com/doi/abs/10.1111/mec.70568",
+    "link_label": "Read the paper →"
+  },
+  {
+    "common_name": "Western pygmy perch",
+    "scientific_name": "Nannoperca vittata",
+    "image": "/assets/images/research/species/western-pygmy-perch.jpg",
+    "alt": "A colourful western pygmy perch in a tank.",
+    "credit": "Tim Storer",
+    "credit_url": "https://rivers.dwer.wa.gov.au/species/nannoperca-vittata/",
+    "description": "Exploring evolutionary history and cryptic diversification using genomics.",
+    "link": "https://www.nature.com/articles/s41437-024-00700-6",
+    "link_label": "Read the paper →"
+  },
+  {
+    "common_name": "Yarra pygmy perch",
+    "scientific_name": "Nannoperca obscura",
+    "image": "/assets/images/research/species/yarra-pygmy-perch.jpg",
+    "alt": "A handful of Yarra pygmy perch held in the hand above a bucket.",
+    "credit": "Nature Glenelg Trust",
+    "credit_url": "https://natureglenelg.org.au/threatened-fish-get-the-clip-for-conservation-yarra-pygmy-perch-update/",
+    "description": "Exploring evolutionary and demographic history using genomics.",
+    "link": "https://link.springer.com/article/10.1186/s12862-022-01990-2",
+    "link_label": "Read the paper →"
+  },
+  {
+    "common_name": "Southern pygmy perch",
+    "scientific_name": "Nannoperca australis",
+    "image": "/assets/images/research/species/southern-pygmy-perch.jpg",
+    "alt": "A southern pygmy perch held in the hand above a creek.",
+    "credit": "Mallee CMA",
+    "credit_url": "https://www.facebook.com/malleecma/posts/welcoming-back-the-southern-pygmy-perch-listed-as-vulnerable-under-the-environme/398484462432538/",
+    "description": "Exploring evolutionary history and assessing community-led translocation success using genomics.",
+    "link": "https://conbio.onlinelibrary.wiley.com/doi/full/10.1111/csp2.13054",
+    "link_label": "Read the paper →"
+  },
 ]
