@@ -292,3 +292,157 @@ body.photography-page .toc a:hover {
   }
 
 }
+
+/* ==========================================
+   CONTACT FORM
+   ========================================== */
+
+.contact-form {
+  max-width: 700px;
+  margin: 2rem 0;
+}
+
+/* Individual form sections */
+
+.contact-form .form-group {
+  margin-bottom: 1.75rem;
+}
+
+/* Field labels */
+
+.contact-form label,
+.contact-form legend {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+/* Required field indicator */
+
+.contact-form .required {
+  color: #C85C65;
+  font-weight: 700;
+}
+
+/* Text inputs */
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+  display: block;
+
+  width: 100%;
+  padding: 0.85rem 1rem;
+
+  background-color: #FFFFFF;
+  color: #303632;
+
+  border: 1px solid #AAAAAA;
+  border-radius: 6px;
+
+  font-family: inherit;
+  font-size: 1rem;
+
+  box-sizing: border-box;
+}
+
+/* Input focus */
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: 2px solid #00635D;
+  outline-offset: 2px;
+}
+
+/* Message box */
+
+.contact-form textarea {
+  resize: vertical;
+  min-height: 160px;
+}
+
+/* Checkbox container */
+
+.contact-form .enquiry-options {
+  border: 1px solid rgba(128, 128, 128, 0.5);
+  border-radius: 8px;
+
+  padding: 1.25rem;
+}
+
+/* Help text */
+
+.contact-form .form-help {
+  font-size: 0.9rem;
+  opacity: 0.85;
+  margin-bottom: 1rem;
+}
+
+/* Checkbox labels */
+
+.contact-form .checkbox-option {
+  display: flex;
+  align-items: center;
+
+  gap: 0.75rem;
+  margin-bottom: 0.8rem;
+
+  font-weight: 400;
+  cursor: pointer;
+}
+
+/* Checkboxes */
+
+.contact-form input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+
+  accent-color: #00635D;
+  cursor: pointer;
+
+  flex-shrink: 0;
+}
+
+/* Submit button */
+
+.contact-form .form-submit {
+  margin-top: 2rem;
+}
+
+.contact-form button[type="submit"] {
+  background-color: #4C212A;
+  color: #FFFFFF;
+
+  border: none;
+  border-radius: 6px;
+
+  padding: 0.9rem 1.75rem;
+
+  font-size: 1rem;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.contact-form button[type="submit"]:hover {
+  background-color: #00635D;
+  color: #FFFFFF;
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 768px) {
+
+  .contact-form {
+    width: 100%;
+  }
+
+  .contact-form .enquiry-options {
+    padding: 1rem;
+  }
+
+  .contact-form button[type="submit"] {
+    width: 100%;
+  }
+
+}
