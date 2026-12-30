@@ -1,9 +1,10 @@
-.species-widget {
-  margin: 1.5rem 0;
-  width: 100%;
-}
+/* ==========================================
+   RESEARCH SPECIES CARDS
+   ========================================== */
 
-.species-grid {
+/* Force exactly two columns on desktop */
+
+#species-gallery .species-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.5rem;
@@ -11,8 +12,10 @@
   width: 100%;
 }
 
-.species-card {
-  background-color: #60303A;
+/* Teal species cards */
+
+#species-gallery .species-card {
+  background-color: #00635D;
   color: #FFFFFF;
 
   border: 1px solid rgba(255, 255, 255, 0.2);
@@ -27,152 +30,11 @@
   height: 100%;
 }
 
-.species-figure {
-  margin: 0;
-  width: 100%;
-}
-
-.species-figure img {
-  display: block;
-
-  width: 100%;
-  aspect-ratio: 4 / 3;
-
-  object-fit: cover;
-}
-
-.species-figure figcaption {
-  font-size: 0.72rem;
-  line-height: 1.4;
-
-  padding: 0.35rem 0.75rem;
-
-  color: #EEEEEE;
-
-  overflow-wrap: anywhere;
-}
-
-.species-card-body {
-  padding: 1rem;
-
-  display: flex;
-  flex-direction: column;
-
-  flex-grow: 1;
-  gap: 0.5rem;
-}
-
-.species-card-body h3 {
-  margin: 0;
-
-  font-size: 1.1rem;
-  line-height: 1.3;
-
-  color: #FFFFFF;
-}
-
-.species-scientific {
-  display: block;
-  font-style: italic;
-  color: #F1E5E7;
-  font-size: 0.95rem;
-}
-
-.species-card-body p {
-  margin: 0.25rem 0 0.75rem;
-
-  line-height: 1.5;
-  color: #FFFFFF;
-
-  flex-grow: 1;
-}
-
-.species-card a {
-  color: #FFFFFF;
-  text-decoration: underline;
-}
-
-.species-card a:hover {
-  color: #F2CDD5;
-}
-
-.species-card-body > a {
-  margin-top: auto;
-  font-weight: 600;
-}
-
-.species-pagination {
-  display: flex;
-
-  justify-content: center;
-  align-items: center;
-
-  gap: 1rem;
-  flex-wrap: wrap;
-
-  margin: 1.5rem 0;
-}
-
-.species-pagination[hidden] {
-  display: none;
-}
-
-.species-pagination button {
-  padding: 0.55rem 1rem;
-
-  background-color: transparent;
-  color: inherit;
-
-  border: 1px solid currentColor;
-  border-radius: 6px;
-
-  cursor: pointer;
-
-  font-size: 0.9rem;
-  transition: background-color 0.2s ease;
-}
-
-.species-pagination button:hover:not(:disabled) {
-  background-color: rgba(255, 255, 255, 0.12);
-}
-
-.species-pagination button:disabled {
-  opacity: 0.4;
-  cursor: not-allowed;
-}
-
-.species-pagination button:focus-visible,
-.species-card a:focus-visible {
-  outline: 3px solid #FFFFFF;
-  outline-offset: 3px;
-}
-
-#species-status {
-  font-size: 0.9rem;
-  text-align: center;
-}
+/* Mobile: one column */
 
 @media (max-width: 768px) {
-
-  .species-grid {
+  #species-gallery .species-grid {
     grid-template-columns: 1fr;
     gap: 1rem;
   }
-
-  .species-card-body {
-    padding: 0.85rem;
-  }
-
-  .species-card-body h3 {
-    font-size: 1.05rem;
-  }
-
-  .species-pagination {
-    gap: 0.75rem;
-  }
-
-  .species-pagination button {
-    padding: 0.5rem 0.75rem;
-  }
-
 }
