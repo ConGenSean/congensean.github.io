@@ -26,6 +26,7 @@ github_username: ConGenSean
 minimal_mistakes_skin: "dark"
 search: true
 inaturalist_username: "seanpai"
+formspree_id: "xljnpqko"
 
 # Build settings
 markdown: kramdown
