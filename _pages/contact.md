@@ -206,3 +206,8 @@ For other questions about my work, please use the contact email above.
 </p>
 
 {% endif %}
+
+<script
+  src="{{ '/assets/js/contact-form.js' | relative_url }}"
+  defer>
+</script>
