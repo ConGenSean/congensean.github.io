@@ -7,7 +7,7 @@ author_profile: true
 
 # Get in touch
 
-I'm interested in connecting with people who share an interest in biodiversity, evolutionary biology, conservation and science communication. Whether you're considering a research collaboration, postgraduate study or an outreach event, please feel free to get in touch.
+I'm interested in connecting with people who share an interest in biodiversity, evolutionary biology, conservation and science communication. Whether you're considering a research collaboration, postgraduate study or an outreach event, please feel free to get in touch using the form or my email below.
 
 ## Contact details
 
@@ -35,7 +35,7 @@ For research partnerships, collaborative projects and discussions about genetics
 
 ### Postgraduate research
 
-For Honours, Masters and PhD enquiries, please include your background, interests and a CV or transcript. Suggested subject: **Prospective research student enquiry**.
+For Honours, Masters and PhD enquiries, please include your background, interests and a CV or transcript. Suggested subject: **PhD/Masters by Research student enquiry**.
 
 ### Science communication and outreach
 
@@ -45,7 +45,6 @@ For speaking invitations, school or community events, media enquiries and indust
 
 For other questions about my work, please use the contact email above.
 
-<!-- Optional: replace with a mailto button once the email address is confirmed. -->
 
 <h2>Contact Form</h2>
 
