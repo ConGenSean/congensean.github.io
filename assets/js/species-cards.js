@@ -1,6 +1,6 @@
 (()=>{'use strict';
 const root=document.getElementById('species-gallery');if(!root)return;
-const PAGE_SIZE=6;
+const PAGE_SIZE=4;
 const grid=root.querySelector('#species-grid'),nav=root.querySelector('#species-pagination'),prev=root.querySelector('#species-prev'),next=root.querySelector('#species-next'),status=root.querySelector('#species-status');
 let entries=[];let page=0;
 try{const parsed=JSON.parse(document.getElementById('species-data').textContent);entries=Array.isArray(parsed)?parsed:[]}catch(e){console.error('Species data could not be parsed',e)}
