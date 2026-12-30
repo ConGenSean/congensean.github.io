@@ -47,17 +47,162 @@ For other questions about my work, please use the contact email above.
 
 <!-- Optional: replace with a mailto button once the email address is confirmed. -->
 
-## Enquiry form (optional)
+<h2>Contact Form</h2>
 
-<!-- Set formspree_id in _config.yml to enable this form; otherwise visitors see an email instruction. -->
+<p>
+  Please complete the form below if you would like to
+  discuss research opportunities, collaborations,
+  science communication or other enquiries.
+</p>
+
 {% if site.formspree_id %}
-<form action="https://formspree.io/f/{{ site.formspree_id }}" method="POST" class="research-widget">
- <p><label>Your name<br><input name="name" required autocomplete="name"></label></p>
- <p><label>Your email<br><input name="email" type="email" required autocomplete="email"></label></p>
- <p><label>Enquiry type<br><select name="enquiry_type"><option>General enquiry</option><option>Research collaboration</option><option>Prospective postgraduate student</option><option>Science communication or outreach</option><option>Photography permissions</option></select></label></p>
- <p><label>Message<br><textarea name="message" rows="6" required></textarea></label></p>
- <button type="submit" class="btn btn--primary">Send enquiry</button>
+
+<form
+  id="contact-form"
+  action="https://formspree.io/f/{{ site.formspree_id }}"
+  method="POST"
+  class="contact-form"
+>
+
+  <!-- NAME -->
+
+  <div class="form-group">
+
+    <label for="contact-name">
+      Your Name <span class="required">*</span>
+    </label>
+
+    <input
+      type="text"
+      id="contact-name"
+      name="name"
+      placeholder="Your full name"
+      autocomplete="name"
+      required
+    >
+
+  </div>
+
+
+  <!-- EMAIL -->
+
+  <div class="form-group">
+
+    <label for="contact-email">
+      Email Address <span class="required">*</span>
+    </label>
+
+    <input
+      type="email"
+      id="contact-email"
+      name="email"
+      placeholder="your.email@example.com"
+      autocomplete="email"
+      required
+    >
+
+  </div>
+
+
+  <!-- ENQUIRY TYPE -->
+
+  <fieldset class="form-group enquiry-options">
+
+    <legend>
+      Nature of Enquiry <span class="required">*</span>
+    </legend>
+
+    <p class="form-help">
+      Please select one or more options.
+    </p>
+
+    <label class="checkbox-option">
+      <input
+        type="checkbox"
+        name="enquiry_type"
+        value="Research Collaboration"
+      >
+      Research Collaboration
+    </label>
+
+    <label class="checkbox-option">
+      <input
+        type="checkbox"
+        name="enquiry_type"
+        value="Postgraduate Supervision"
+      >
+      Postgraduate Supervision
+    </label>
+
+    <label class="checkbox-option">
+      <input
+        type="checkbox"
+        name="enquiry_type"
+        value="Communication and Outreach"
+      >
+      Communication and Outreach
+    </label>
+
+    <label class="checkbox-option">
+      <input
+        type="checkbox"
+        name="enquiry_type"
+        value="Media Enquiries"
+      >
+      Media Enquiries
+    </label>
+
+    <label class="checkbox-option">
+      <input
+        type="checkbox"
+        name="enquiry_type"
+        value="General Enquiries"
+      >
+      General Enquiries
+    </label>
+
+  </fieldset>
+
+
+  <!-- MESSAGE -->
+
+  <div class="form-group">
+
+    <label for="contact-message">
+      Your Message <span class="required">*</span>
+    </label>
+
+    <textarea
+      id="contact-message"
+      name="message"
+      rows="7"
+      placeholder="Please provide some details about your enquiry..."
+      required
+    ></textarea>
+
+  </div>
+
+
+  <!-- SUBMIT -->
+
+  <div class="form-submit">
+
+    <button
+      type="submit"
+      class="btn btn--primary"
+    >
+      Send Enquiry
+    </button>
+
+  </div>
+
 </form>
+
 {% else %}
-For now, please use the professional email address listed above. A contact form can be enabled once a Formspree form ID is configured.
+
+<p>
+  The contact form is currently unavailable.
+  Please contact me using the email address above.
+</p>
+
 {% endif %}
