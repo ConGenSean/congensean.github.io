@@ -1,2 +1,11 @@
-<div class="species-grid">{% for species in site.data.species %}<article class="species-card"><h3><em>{{ species.name }}</em></h3><strong>{{ species.label }}</strong><p>{{ species.description }}</p><a href="{{ species.link }}">Explore related work →</a></article>{% endfor %}</div>
-<link rel="stylesheet" href="{{ '/assets/css/widgets.css' | relative_url }}">
+<section id="species-gallery" class="species-widget" aria-label="Research species">
+  <div id="species-grid" class="species-grid" aria-live="polite"></div>
+  <nav id="species-pagination" class="species-pagination" aria-label="Research species pages" hidden>
+    <button id="species-prev" type="button">← Previous</button>
+    <span id="species-status" role="status" aria-live="polite"></span>
+    <button id="species-next" type="button">Next →</button>
+  </nav>
+</section>
+<script type="application/json" id="species-data">{{ site.data.species | jsonify }}</script>
+<link rel="stylesheet" href="{{ '/assets/css/species-cards.css' | relative_url }}">
+<script src="{{ '/assets/js/species-cards.js' | relative_url }}" defer></script>
