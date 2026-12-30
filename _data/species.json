@@ -2,7 +2,7 @@
   {
     "common_name": "Mala",
     "scientific_name": "Lagorchestes hirsutus",
-    "image": "/assets/images/research/species/mala.jpg",
+    "image": "/assets/images/research/species/mala.webp",
     "alt": "Rufous hare wallabies at Newhaven Sanctuary.",
     "credit": "Wayne Lawler/AWC",
     "credit_url": "https://www.australianwildlife.org/animals/mala",
@@ -13,7 +13,7 @@
   {
     "common_name": "Corellas",
     "scientific_name": "Corella spp.",
-    "image": "/assets/images/research/species/corella.jpg",
+    "image": "/assets/images/research/species/corella.webp",
     "alt": "A pair of preening little corellas in a tree.",
     "credit": "Sean Buckley",
     "credit_url": "https://inaturalist.ala.org.au/observations/333133576",
@@ -24,7 +24,7 @@
   {
     "common_name": "Quenda",
     "scientific_name": "Isoodon fusciventer",
-    "image": "/assets/images/research/species/quenda.jpg",
+    "image": "/assets/images/research/species/quenda.webp",
     "alt": "A damp quenda in lush grass in Mandurah.",
     "credit": "Sean Buckley",
     "credit_url": "https://inaturalist.ala.org.au/observations/305177008",
@@ -35,7 +35,7 @@
   {
     "common_name": "Buchanan's snake-eyed skink",
     "scientific_name": "Cryptoblepharus buchananii",
-    "image": "/assets/images/research/species/buchanans-snake-eyed-skink.jpg",
+    "image": "/assets/images/research/species/buchanans-snake-eyed-skink.webp",
     "alt": "A skink perched on the side of burnt grass tree stump.",
     "credit": "Sean Buckley",
     "credit_url": "https://inaturalist.ala.org.au/observations/270139848",
@@ -46,7 +46,7 @@
   {
     "common_name": "Western ringtail possum",
     "scientific_name": "Pseudocheirus occidentalis",
-    "image": "/assets/images/research/species/western-ringtail-possum.jpg",
+    "image": "/assets/images/research/species/western-ringtail-possum.webp",
     "alt": "A western ringtail possum perched in a peppermint tree.",
     "credit": "Sean Buckley",
     "credit_url": "",
@@ -57,7 +57,7 @@
   {
     "common_name": "Western pygmy perch",
     "scientific_name": "Nannoperca vittata",
-    "image": "/assets/images/research/species/western-pygmy-perch.jpg",
+    "image": "/assets/images/research/species/western-pygmy-perch.webp",
     "alt": "A colourful western pygmy perch in a tank.",
     "credit": "Tim Storer",
     "credit_url": "https://rivers.dwer.wa.gov.au/species/nannoperca-vittata/",
@@ -68,7 +68,7 @@
   {
     "common_name": "Yarra pygmy perch",
     "scientific_name": "Nannoperca obscura",
-    "image": "/assets/images/research/species/yarra-pygmy-perch.jpg",
+    "image": "/assets/images/research/species/yarra-pygmy-perch.webp",
     "alt": "A handful of Yarra pygmy perch held in the hand above a bucket.",
     "credit": "Nature Glenelg Trust",
     "credit_url": "https://natureglenelg.org.au/threatened-fish-get-the-clip-for-conservation-yarra-pygmy-perch-update/",
@@ -79,7 +79,7 @@
   {
     "common_name": "Southern pygmy perch",
     "scientific_name": "Nannoperca australis",
-    "image": "/assets/images/research/species/southern-pygmy-perch.jpg",
+    "image": "/assets/images/research/species/southern-pygmy-perch.webp",
     "alt": "A southern pygmy perch held in the hand above a creek.",
     "credit": "Mallee CMA",
     "credit_url": "https://www.facebook.com/malleecma/posts/welcoming-back-the-southern-pygmy-perch-listed-as-vulnerable-under-the-environme/398484462432538/",
