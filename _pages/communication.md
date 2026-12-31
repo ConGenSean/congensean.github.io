@@ -57,6 +57,12 @@ My communication interests also include the use of popular culture, visual media
 **Date:** 01/09/2026
 
 Short video describing what inspired me to pursue a career in conservation genetics, biodiversity, and some of my recent research.
+
+  <div class="feature-image">
+    <img
+      src="/assets/images/me-sixtyseconds.png"
+      alt="A screenshot of Dr. Buckley inspecting an Eppendorf tube with tissue sample and ethanol from 60 Seconds with a Scientist video.">
+  </div>
   
 ### [Application for the ABC Top 5 Media Residency Program](https://lnkd.in/p/gm8fwky2)
 
@@ -65,6 +71,12 @@ Short video describing what inspired me to pursue a career in conservation genet
 **Date:** 31/05/2026
 
 As part of an application for the 2026 ABC Top 5 Media Residency program, I created a two minute video describing myself, my research, and one of our current research programs on genetic monitoring of an urban translocation of an endemic marsupial, the quenda. While ultimately unsuccessful, I am really proud of how it turned out!
+
+  <div class="feature-image">
+    <img
+      src="/assets/images/me-abc-top5.png"
+      alt="A screenshot of Dr. Buckley with a plush quenda as part of the ABC Top 5 video.">
+  </div>
 
 ### Urban Refuges for Wildlife: A Question of Quenda
 
